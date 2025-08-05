@@ -1,0 +1,383 @@
+timestamp,parameter,rule,value,rule_description
+14:05:10,High Leak Test,Rule3,0,Enam poin berurutan semuanya naik atau turun
+14:05:47,High Leak Test,Rule3,0,Enam poin berurutan semuanya naik atau turun
+14:06:24,High Leak Test,Rule3,0,Enam poin berurutan semuanya naik atau turun
+14:07:01,High Leak Test,Rule3,0,Enam poin berurutan semuanya naik atau turun
+14:07:38,High Leak Test,Rule3,0,Enam poin berurutan semuanya naik atau turun
+14:08:14,High Leak Test,Rule3,1,Enam poin berurutan semuanya naik atau turun
+14:11:56,High Leak Test,Rule3,1,Enam poin berurutan semuanya naik atau turun
+14:12:31,High Leak Test,Rule3,1,Enam poin berurutan semuanya naik atau turun
+14:13:08,High Leak Test,Rule3,0,Enam poin berurutan semuanya naik atau turun
+14:13:45,High Leak Test,Rule3,0,Enam poin berurutan semuanya naik atau turun
+14:14:21,High Leak Test,Rule3,0,Enam poin berurutan semuanya naik atau turun
+14:14:59,High Leak Test,Rule3,0,Enam poin berurutan semuanya naik atau turun
+14:15:36,High Leak Test,Rule3,0,Enam poin berurutan semuanya naik atau turun
+14:16:13,High Leak Test,Rule3,0,Enam poin berurutan semuanya naik atau turun
+14:16:50,High Leak Test,Rule3,1,Enam poin berurutan semuanya naik atau turun
+14:14:08,Low Leak Test,Rule1,10,Satu poin lebih dari 3 simpangan baku
+14:04:57,Low Leak Test,Rule7,1,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:05:34,Low Leak Test,Rule7,1,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:06:09,Low Leak Test,Rule7,4,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:06:47,Low Leak Test,Rule7,2,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:07:23,Low Leak Test,Rule7,1,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:08:01,Low Leak Test,Rule7,1,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:08:37,Low Leak Test,Rule7,2,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:09:14,Low Leak Test,Rule7,1,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:10:06,Low Leak Test,Rule7,1,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:10:36,Low Leak Test,Rule7,1,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:11:07,Low Leak Test,Rule7,0,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:11:41,Low Leak Test,Rule7,3,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:12:18,Low Leak Test,Rule7,1,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:12:55,Low Leak Test,Rule7,2,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:13:31,Low Leak Test,Rule7,1,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:05:50,Boot Load,Rule6,371,Empat dari lima poin berurutan lebih dari 1 simpangan baku dari mean dalam arah yang sama
+14:06:31,Boot Load,Rule6,397,Empat dari lima poin berurutan lebih dari 1 simpangan baku dari mean dalam arah yang sama
+14:07:05,Boot Load,Rule6,373,Empat dari lima poin berurutan lebih dari 1 simpangan baku dari mean dalam arah yang sama
+14:07:49,Boot Load,Rule6,716,Empat dari lima poin berurutan lebih dari 1 simpangan baku dari mean dalam arah yang sama
+14:08:18,Boot Load,Rule6,408,Empat dari lima poin berurutan lebih dari 1 simpangan baku dari mean dalam arah yang sama
+14:12:27,Seal Check Air Pressure,Rule3,107,Enam poin berurutan semuanya naik atau turun
+14:12:53,Seal Check Air Pressure,Rule3,122,Enam poin berurutan semuanya naik atau turun
+14:13:31,Seal Check Air Pressure,Rule3,126,Enam poin berurutan semuanya naik atau turun
+14:14:10,Seal Check Air Pressure,Rule3,137,Enam poin berurutan semuanya naik atau turun
+14:14:45,Seal Check Air Pressure,Rule3,143,Enam poin berurutan semuanya naik atau turun
+14:15:18,Seal Check Air Pressure,Rule3,143,Enam poin berurutan semuanya naik atau turun
+14:06:16,High Press Leak Test,Rule3,15.9,Enam poin berurutan semuanya naik atau turun
+14:06:53,High Press Leak Test,Rule3,15.9,Enam poin berurutan semuanya naik atau turun
+14:07:29,High Press Leak Test,Rule3,15.9,Enam poin berurutan semuanya naik atau turun
+14:08:06,High Press Leak Test,Rule3,16.0,Enam poin berurutan semuanya naik atau turun
+14:08:43,High Press Leak Test,Rule3,16.1,Enam poin berurutan semuanya naik atau turun
+14:09:20,High Press Leak Test,Rule3,16.4,Enam poin berurutan semuanya naik atau turun
+14:05:16,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:05:49,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:06:28,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:07:08,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:07:43,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:08:16,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:08:52,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:09:30,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:10:14,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:10:49,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:11:21,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:11:57,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:12:32,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:13:10,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:13:47,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:14:24,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:15:04,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:15:40,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:16:13,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:16:51,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:05:16,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:05:49,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:06:28,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:07:08,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:07:43,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:08:16,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:08:52,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:09:30,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:10:14,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:10:49,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:11:21,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:11:57,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:12:32,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:13:10,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:13:47,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:14:24,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:15:04,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:15:40,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:16:13,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:16:51,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:05:16,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:05:49,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:06:28,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:07:08,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:07:43,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:08:16,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:08:52,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:09:30,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:10:14,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:10:49,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:11:21,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:11:57,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:12:32,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:13:10,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:13:47,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:14:24,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:15:04,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:15:40,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:16:13,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:16:51,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:10:49,Tightening Torque RH,Rule3,34.43,Enam poin berurutan semuanya naik atau turun
+14:11:21,Tightening Torque RH,Rule3,34.43,Enam poin berurutan semuanya naik atau turun
+14:11:57,Tightening Torque RH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:12:32,Tightening Torque RH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:13:10,Tightening Torque RH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:13:47,Tightening Torque RH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:14:24,Tightening Torque RH,Rule3,34.43,Enam poin berurutan semuanya naik atau turun
+14:15:04,Tightening Torque RH,Rule3,34.43,Enam poin berurutan semuanya naik atau turun
+14:15:40,Tightening Torque RH,Rule3,34.43,Enam poin berurutan semuanya naik atau turun
+14:08:52,Tightening Torque RH,Rule6,34.43,Empat dari lima poin berurutan lebih dari 1 simpangan baku dari mean dalam arah yang sama
+14:09:30,Tightening Torque RH,Rule6,34.43,Empat dari lima poin berurutan lebih dari 1 simpangan baku dari mean dalam arah yang sama
+14:10:14,Tightening Torque RH,Rule6,34.33,Empat dari lima poin berurutan lebih dari 1 simpangan baku dari mean dalam arah yang sama
+14:10:49,Tightening Torque RH,Rule6,34.43,Empat dari lima poin berurutan lebih dari 1 simpangan baku dari mean dalam arah yang sama
+14:11:21,Tightening Torque RH,Rule6,34.43,Empat dari lima poin berurutan lebih dari 1 simpangan baku dari mean dalam arah yang sama
+14:11:56,High Leak Test,Rule3,1,Enam poin berurutan semuanya naik atau turun
+14:12:31,High Leak Test,Rule3,1,Enam poin berurutan semuanya naik atau turun
+14:13:08,High Leak Test,Rule3,0,Enam poin berurutan semuanya naik atau turun
+14:13:45,High Leak Test,Rule3,0,Enam poin berurutan semuanya naik atau turun
+14:14:21,High Leak Test,Rule3,0,Enam poin berurutan semuanya naik atau turun
+14:14:59,High Leak Test,Rule3,0,Enam poin berurutan semuanya naik atau turun
+14:15:36,High Leak Test,Rule3,0,Enam poin berurutan semuanya naik atau turun
+14:16:13,High Leak Test,Rule3,0,Enam poin berurutan semuanya naik atau turun
+14:16:50,High Leak Test,Rule3,1,Enam poin berurutan semuanya naik atau turun
+14:17:27,High Leak Test,Rule3,1,Enam poin berurutan semuanya naik atau turun
+14:14:08,Low Leak Test,Rule1,10,Satu poin lebih dari 3 simpangan baku
+14:04:57,Low Leak Test,Rule7,1,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:05:34,Low Leak Test,Rule7,1,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:06:09,Low Leak Test,Rule7,4,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:06:47,Low Leak Test,Rule7,2,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:07:23,Low Leak Test,Rule7,1,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:08:01,Low Leak Test,Rule7,1,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:08:37,Low Leak Test,Rule7,2,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:09:14,Low Leak Test,Rule7,1,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:10:06,Low Leak Test,Rule7,1,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:10:36,Low Leak Test,Rule7,1,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:11:07,Low Leak Test,Rule7,0,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:11:41,Low Leak Test,Rule7,3,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:12:18,Low Leak Test,Rule7,1,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:12:55,Low Leak Test,Rule7,2,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:13:31,Low Leak Test,Rule7,1,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:05:50,Boot Load,Rule6,371,Empat dari lima poin berurutan lebih dari 1 simpangan baku dari mean dalam arah yang sama
+14:06:31,Boot Load,Rule6,397,Empat dari lima poin berurutan lebih dari 1 simpangan baku dari mean dalam arah yang sama
+14:07:05,Boot Load,Rule6,373,Empat dari lima poin berurutan lebih dari 1 simpangan baku dari mean dalam arah yang sama
+14:07:49,Boot Load,Rule6,716,Empat dari lima poin berurutan lebih dari 1 simpangan baku dari mean dalam arah yang sama
+14:08:18,Boot Load,Rule6,408,Empat dari lima poin berurutan lebih dari 1 simpangan baku dari mean dalam arah yang sama
+14:12:27,Seal Check Air Pressure,Rule3,107,Enam poin berurutan semuanya naik atau turun
+14:12:53,Seal Check Air Pressure,Rule3,122,Enam poin berurutan semuanya naik atau turun
+14:13:31,Seal Check Air Pressure,Rule3,126,Enam poin berurutan semuanya naik atau turun
+14:14:10,Seal Check Air Pressure,Rule3,137,Enam poin berurutan semuanya naik atau turun
+14:14:45,Seal Check Air Pressure,Rule3,143,Enam poin berurutan semuanya naik atau turun
+14:15:18,Seal Check Air Pressure,Rule3,143,Enam poin berurutan semuanya naik atau turun
+14:06:16,High Press Leak Test,Rule3,15.9,Enam poin berurutan semuanya naik atau turun
+14:06:53,High Press Leak Test,Rule3,15.9,Enam poin berurutan semuanya naik atau turun
+14:07:29,High Press Leak Test,Rule3,15.9,Enam poin berurutan semuanya naik atau turun
+14:08:06,High Press Leak Test,Rule3,16.0,Enam poin berurutan semuanya naik atau turun
+14:08:43,High Press Leak Test,Rule3,16.1,Enam poin berurutan semuanya naik atau turun
+14:09:20,High Press Leak Test,Rule3,16.4,Enam poin berurutan semuanya naik atau turun
+14:05:49,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:06:28,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:07:08,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:07:43,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:08:16,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:08:52,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:09:30,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:10:14,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:10:49,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:11:21,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:11:57,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:12:32,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:13:10,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:13:47,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:14:24,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:15:04,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:15:40,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:16:13,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:16:51,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:17:29,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:05:49,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:06:28,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:07:08,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:07:43,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:08:16,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:08:52,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:09:30,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:10:14,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:10:49,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:11:21,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:11:57,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:12:32,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:13:10,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:13:47,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:14:24,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:15:04,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:15:40,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:16:13,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:16:51,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:17:29,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:05:49,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:06:28,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:07:08,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:07:43,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:08:16,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:08:52,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:09:30,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:10:14,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:10:49,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:11:21,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:11:57,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:12:32,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:13:10,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:13:47,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:14:24,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:15:04,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:15:40,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:16:13,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:16:51,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:17:29,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:10:49,Tightening Torque RH,Rule3,34.43,Enam poin berurutan semuanya naik atau turun
+14:11:21,Tightening Torque RH,Rule3,34.43,Enam poin berurutan semuanya naik atau turun
+14:11:57,Tightening Torque RH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:12:32,Tightening Torque RH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:13:10,Tightening Torque RH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:13:47,Tightening Torque RH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:14:24,Tightening Torque RH,Rule3,34.43,Enam poin berurutan semuanya naik atau turun
+14:15:04,Tightening Torque RH,Rule3,34.43,Enam poin berurutan semuanya naik atau turun
+14:15:40,Tightening Torque RH,Rule3,34.43,Enam poin berurutan semuanya naik atau turun
+14:05:49,Tightening Torque RH,Rule7,34.43,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:06:28,Tightening Torque RH,Rule7,34.43,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:07:08,Tightening Torque RH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:07:43,Tightening Torque RH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:08:16,Tightening Torque RH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:08:52,Tightening Torque RH,Rule7,34.43,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:09:30,Tightening Torque RH,Rule7,34.43,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:10:14,Tightening Torque RH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:10:49,Tightening Torque RH,Rule7,34.43,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:11:21,Tightening Torque RH,Rule7,34.43,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:11:57,Tightening Torque RH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:12:32,Tightening Torque RH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:13:10,Tightening Torque RH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:13:47,Tightening Torque RH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:14:24,Tightening Torque RH,Rule7,34.43,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:15:04,Tightening Torque RH,Rule7,34.43,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:15:40,Tightening Torque RH,Rule7,34.43,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:16:13,Tightening Torque RH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:16:51,Tightening Torque RH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:17:29,Tightening Torque RH,Rule7,34.43,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:13:55,Supply Air Pressure Boot Check,Rule3,31,Enam poin berurutan semuanya naik atau turun
+14:14:32,Supply Air Pressure Boot Check,Rule3,30,Enam poin berurutan semuanya naik atau turun
+14:15:09,Supply Air Pressure Boot Check,Rule3,29,Enam poin berurutan semuanya naik atau turun
+14:15:46,Supply Air Pressure Boot Check,Rule3,27,Enam poin berurutan semuanya naik atau turun
+14:16:23,Supply Air Pressure Boot Check,Rule3,27,Enam poin berurutan semuanya naik atau turun
+14:17:38,Supply Air Pressure Boot Check,Rule3,26,Enam poin berurutan semuanya naik atau turun
+14:11:56,High Leak Test,Rule3,1,Enam poin berurutan semuanya naik atau turun
+14:12:31,High Leak Test,Rule3,1,Enam poin berurutan semuanya naik atau turun
+14:13:08,High Leak Test,Rule3,0,Enam poin berurutan semuanya naik atau turun
+14:13:45,High Leak Test,Rule3,0,Enam poin berurutan semuanya naik atau turun
+14:14:21,High Leak Test,Rule3,0,Enam poin berurutan semuanya naik atau turun
+14:14:59,High Leak Test,Rule3,0,Enam poin berurutan semuanya naik atau turun
+14:15:36,High Leak Test,Rule3,0,Enam poin berurutan semuanya naik atau turun
+14:16:13,High Leak Test,Rule3,0,Enam poin berurutan semuanya naik atau turun
+14:16:50,High Leak Test,Rule3,1,Enam poin berurutan semuanya naik atau turun
+14:17:27,High Leak Test,Rule3,1,Enam poin berurutan semuanya naik atau turun
+14:14:08,Low Leak Test,Rule1,10,Satu poin lebih dari 3 simpangan baku
+14:05:50,Boot Load,Rule6,371,Empat dari lima poin berurutan lebih dari 1 simpangan baku dari mean dalam arah yang sama
+14:06:31,Boot Load,Rule6,397,Empat dari lima poin berurutan lebih dari 1 simpangan baku dari mean dalam arah yang sama
+14:07:05,Boot Load,Rule6,373,Empat dari lima poin berurutan lebih dari 1 simpangan baku dari mean dalam arah yang sama
+14:07:49,Boot Load,Rule6,716,Empat dari lima poin berurutan lebih dari 1 simpangan baku dari mean dalam arah yang sama
+14:08:18,Boot Load,Rule6,408,Empat dari lima poin berurutan lebih dari 1 simpangan baku dari mean dalam arah yang sama
+14:12:27,Seal Check Air Pressure,Rule3,107,Enam poin berurutan semuanya naik atau turun
+14:12:53,Seal Check Air Pressure,Rule3,122,Enam poin berurutan semuanya naik atau turun
+14:13:31,Seal Check Air Pressure,Rule3,126,Enam poin berurutan semuanya naik atau turun
+14:14:10,Seal Check Air Pressure,Rule3,137,Enam poin berurutan semuanya naik atau turun
+14:14:45,Seal Check Air Pressure,Rule3,143,Enam poin berurutan semuanya naik atau turun
+14:15:18,Seal Check Air Pressure,Rule3,143,Enam poin berurutan semuanya naik atau turun
+14:06:16,High Press Leak Test,Rule3,15.9,Enam poin berurutan semuanya naik atau turun
+14:06:53,High Press Leak Test,Rule3,15.9,Enam poin berurutan semuanya naik atau turun
+14:07:29,High Press Leak Test,Rule3,15.9,Enam poin berurutan semuanya naik atau turun
+14:08:06,High Press Leak Test,Rule3,16.0,Enam poin berurutan semuanya naik atau turun
+14:08:43,High Press Leak Test,Rule3,16.1,Enam poin berurutan semuanya naik atau turun
+14:09:20,High Press Leak Test,Rule3,16.4,Enam poin berurutan semuanya naik atau turun
+14:14:50,High Press Leak Test,Rule6,16.3,Empat dari lima poin berurutan lebih dari 1 simpangan baku dari mean dalam arah yang sama
+14:15:27,High Press Leak Test,Rule6,16.1,Empat dari lima poin berurutan lebih dari 1 simpangan baku dari mean dalam arah yang sama
+14:16:04,High Press Leak Test,Rule6,16.3,Empat dari lima poin berurutan lebih dari 1 simpangan baku dari mean dalam arah yang sama
+14:16:41,High Press Leak Test,Rule6,16.5,Empat dari lima poin berurutan lebih dari 1 simpangan baku dari mean dalam arah yang sama
+14:17:44,High Press Leak Test,Rule6,16.4,Empat dari lima poin berurutan lebih dari 1 simpangan baku dari mean dalam arah yang sama
+14:05:49,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:06:28,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:07:08,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:07:43,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:08:16,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:08:52,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:09:30,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:10:14,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:10:49,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:11:21,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:11:57,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:12:32,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:13:10,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:13:47,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:14:24,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:15:04,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:15:40,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:16:13,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:16:51,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:17:29,Tightening Torque LH,Rule2,34.33,Sembilan poin berurutan pada sisi yang sama dari mean
+14:05:49,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:06:28,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:07:08,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:07:43,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:08:16,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:08:52,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:09:30,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:10:14,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:10:49,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:11:21,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:11:57,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:12:32,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:13:10,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:13:47,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:14:24,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:15:04,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:15:40,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:16:13,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:16:51,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:17:29,Tightening Torque LH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:05:49,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:06:28,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:07:08,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:07:43,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:08:16,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:08:52,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:09:30,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:10:14,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:10:49,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:11:21,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:11:57,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:12:32,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:13:10,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:13:47,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:14:24,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:15:04,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:15:40,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:16:13,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:16:51,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:17:29,Tightening Torque LH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:10:49,Tightening Torque RH,Rule3,34.43,Enam poin berurutan semuanya naik atau turun
+14:11:21,Tightening Torque RH,Rule3,34.43,Enam poin berurutan semuanya naik atau turun
+14:11:57,Tightening Torque RH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:12:32,Tightening Torque RH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:13:10,Tightening Torque RH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:13:47,Tightening Torque RH,Rule3,34.33,Enam poin berurutan semuanya naik atau turun
+14:14:24,Tightening Torque RH,Rule3,34.43,Enam poin berurutan semuanya naik atau turun
+14:15:04,Tightening Torque RH,Rule3,34.43,Enam poin berurutan semuanya naik atau turun
+14:15:40,Tightening Torque RH,Rule3,34.43,Enam poin berurutan semuanya naik atau turun
+14:05:49,Tightening Torque RH,Rule7,34.43,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:06:28,Tightening Torque RH,Rule7,34.43,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:07:08,Tightening Torque RH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:07:43,Tightening Torque RH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:08:16,Tightening Torque RH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:08:52,Tightening Torque RH,Rule7,34.43,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:09:30,Tightening Torque RH,Rule7,34.43,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:10:14,Tightening Torque RH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:10:49,Tightening Torque RH,Rule7,34.43,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:11:21,Tightening Torque RH,Rule7,34.43,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:11:57,Tightening Torque RH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:12:32,Tightening Torque RH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:13:10,Tightening Torque RH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:13:47,Tightening Torque RH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:14:24,Tightening Torque RH,Rule7,34.43,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:15:04,Tightening Torque RH,Rule7,34.43,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:15:40,Tightening Torque RH,Rule7,34.43,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:16:13,Tightening Torque RH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:16:51,Tightening Torque RH,Rule7,34.33,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
+14:17:29,Tightening Torque RH,Rule7,34.43,Empatbelas poin dalam satu baris semuanya ada di antara 1 simpangan baku dari rata-rata di kedua arah.
